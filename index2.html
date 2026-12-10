@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى قطتي ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  color: #fff5ef;
+  background: #080405 url("background.jpg") center center / cover fixed;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0,0,0,.72),
+    rgba(25,0,7,.68),
+    rgba(0,0,0,.82)
+  );
+  z-index: -1;
+}
+
+section {
+  min-height: 100vh;
+  padding: 45px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.gold {
+  color: #e8c77e;
+}
+
+h1 {
+  font-size: clamp(32px, 7vw, 55px);
+  margin: 20px 0;
+  text-shadow: 0 0 25px #b51b35;
+}
+
+h2 {
+  color: #e8c77e;
+  margin: 15px 0;
+}
+
+p {
+  font-size: 18px;
+  line-height: 2.1;
+  max-width: 650px;
+  margin: 10px auto;
+}
+
+.heart {
+  font-size: 75px;
+  color: #e21b43;
+  animation: beat 1.2s infinite;
+  text-shadow: 0 0 30px red;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+button {
+  background: linear-gradient(120deg,#8d102a,#c99a4c);
+  color: white;
+  border: 1px solid #f0cf87;
+  padding: 16px 30px;
+  border-radius: 35px;
+  font-size: 17px;
+  margin: 25px 0;
+  cursor: pointer;
+  box-shadow: 0 0 25px #a91637;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.07);
+}
+
+.card {
+  background: rgba(12,4,7,.78);
+  backdrop-filter: blur(8px);
+  border: 1px solid #c69b55;
+  border-radius: 25px;
+  padding: 28px 20px;
+  width: 100%;
+  max-width: 650px;
+  box-shadow: 0 0 35px #8d142b44;
+  margin: 20px 0;
+}
+
+.line {
+  width: 100px;
+  height: 2px;
+  background: #e8c77e;
+  margin: 22px auto;
+}
+
+.small {
+  color: #d0b8b3;
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+.floating {
+  position: fixed;
+  bottom: -40px;
+  color: #f21c46;
+  pointer-events: none;
+  animation: rise 6s linear forwards;
+  z-index: 10;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  padding: 25px;
+  color: #e8c77e;
+  background: rgba(0,0,0,.6);
+}
+
+@media(max-width:600px) {
+  p { font-size: 16px; }
+  section { padding: 30px 16px; }
+  .card { padding: 23px 15px; }
+}
+
+</style >
+</head>
+
+<body>
+
+<section id="start">
+  <div class="heart">♥</div>
+  <p class="gold">رسالة سرية للغاية</p>
+  <h1>إلى قطتي المدللة 🐈</h1>
+  <div class="line"></div>
+  <p>فيه قضية خطيرة جدًا تخصك...</p>
+  <p class="small">ممنوع المغادرة قبل قراءة الملف بالكامل.</p>
+  <button onclick="show('case')">افتح الملف يا قطتي ❤️</button>
+</section>
+
+<section id="case">
+  <p class="gold">ملف القضية رقم 001</p>
+  <h1>أنت متهم! 😂</h1>
+
+  <div class="card">
+    <h2>التهمة الأولى:</h2>
+    <p>سرقة قلب فتاة بريئة والاستيلاء على تفكيرها وإشغال عقلها بك طول اليوم!</p>
+
+    <div class="line"></div>
+
+    <h2>الأدلة:</h2>
+    <p>
+      كل ما تشوف اسمك تبتسم.<br>
+      كل ما تسمع صوتك تنسى كانت بتعمل إيه.<br>
+      وكل ما تزعل منك ترجع تحبك برضه!
+    </p>
+  </div>
+
+  <button onclick="show('sentence')">اعرف الحكم 😂</button>
+</section>
+
+<section id="sentence">
+  <div class="heart">♥</div>
+  <h1>الحكم النهائي</h1>
+
+  <div class="card">
+    <p>بعد الاطلاع على الأدلة وسماع أقوال القلب...</p>
+    <h2>حُكم عليك بالحب المؤبد! 😂</h2>
+    <p>
+      مع الأشغال الشاقة في الدلع والاهتمام والضحك،
+      وممنوع الاستئناف أو الهروب!
+    </p>
+  </div>
+
+  <button onclick="show('love')">اسمع بقى يا قطتي ❤️</button>
+</section>
+
+<section id="love">
+  <p class="gold">بعيدًا عن التحقيقات والهزار...</p>
+  <h1>عايزة أقولك حاجة</h1>
+
+  <div class="card">
+    <p>
+      يمكن أنا مش بعرف أقول كل اللي جوايا طول الوقت،
+      ويمكن ساعات أكون رغاية أو رخمة أو أتصرف بعفوية،
+      بس في حاجة واحدة متأكدة منها...
+    </p>
+
+    <h2>وجودك في حياتي حاجة حلوة أوي ❤️</h2>
+
+    <p>
+      بحب ضحكتك وكلامك وتفاصيلك الصغيرة،
+      وحتى الحاجات اللي بتستفزني فيك 😂
+      بحب إنك قطتي وإن ليك مكان في قلبي محدش يعرف ياخده.
+    </p>
+
+    <p>أنا مش بعملك المفاجأة دي عشان مناسبة معينة...</p>
+
+    <h2>أنا بعملها عشان إنت تستاهل تعرف إنك محبوب.</h2>
+  </div>
+
+  <button onclick="show('end')">آخر مفاجأة يا قطتي 🐈</button>
+</section>
+
+<section id="end">
+  <div class="heart">♥</div>
+  <p class="gold">من صاحبة القلب المسروق</p>
+  <h1>بحبك يا قطتي</h1>
+  <div class="line"></div>
+
+  <div class="card">
+    <p>
+      وهفضل أختارك وسط كل الناس،
+      وأحبك بكل تفاصيلك...
+    </p>
+    <h2>حتى لو إنت قط مشاغب جدًا 😂❤️</h2>
+    <p>تم إغلاق القضية.. لكن الحب مستمر للأبد.</p>
+  </div>
+
+  <button onclick="celebrate()">اضغط هنا لو بتحبني ❤️</button>
+
+  <h2 id="answer" class="hidden">
+    كنت عارفة يا أحلى قطة في الدنيا! 🥹❤️
+  </h2>
+</section>
+
+<footer>
+  صُنع بكل الحب ♥ مخصوص لقطتي
+</footer>
+
+<script>
+
+function show(id) {
+  document.getElementById(id).scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function celebrate() {
+  document.getElementById("answer").classList.remove("hidden");
+
+  for(let i=0; i<40; i++) {
+    let h = document.createElement("div");
+    h.innerHTML = "♥";
+    h.className = "floating";
+    h.style.left = Math.random()*100 + "vw";
+    h.style.fontSize = (15+Math.random()*30) + "px";
+
+    document.body.appendChild(h);
+
+    setTimeout(() => h.remove(), 6000);
+  }
+}
+
+</script>
+
+</body>
+</html>
